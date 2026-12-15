@@ -1,0 +1,18 @@
+{
+  "name": "job-ops",
+  "owner": {
+    "name": "Viraj Dubey"
+  },
+  "metadata": {
+    "description": "A personal, open job search assistant: checks if a job is open, scores fit against your CV, tailors your CV and answers, and tracks applications. Never applies for you."
+  },
+  "plugins": [
+    {
+      "name": "job-ops",
+      "source": "./plugins/job-ops",
+      "description": "Check if a job is open, score fit against your CV, draft a tailored CV and answers, and keep an application tracker. You review everything and press Submit yourself.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}

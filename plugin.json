@@ -1,0 +1,9 @@
+{
+  "name": "job-ops",
+  "version": "0.1.0",
+  "description": "Personal job search assistant: open-check, fit scoring, tailored CV and answers, and an application tracker. Never applies on your behalf.",
+  "author": {
+    "name": "Viraj Dubey"
+  },
+  "keywords": ["job-search", "cv", "resume", "tracker", "career"]
+}
